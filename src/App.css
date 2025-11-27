@@ -36,3 +36,26 @@
     transform: rotate(360deg);
   }
 }
+
+
+.movies_list{
+  margin: 0px 10% 0 10%;
+  padding: 0px 4% 0 4%;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  place-items: center;
+}
+.movie{
+  padding: 25px;
+  margin:30px;
+  border: 1px solid black;
+  width: 50%;
+}
+.movie img{
+  width: 100%;
+}
+
+.active{
+  background-color: #61dafb;
+}
